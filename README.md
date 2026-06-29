@@ -1,17 +1,14 @@
-Project Overview: AI Business Automation Pipeline
 
-This project automates data intake from client inquiries and routes real-time notifications directly to a dedicated team communications channel.
 
-How It Works:
+Project Overview
+I built this automation for a hypothetical company called Acme Corp that was struggling with a slow, manual lead intake process.
 
-Data Capture: Users submit info via a structured Google Form layout.
+The Problem :
+Originally, the team had to constantly open up their Google Sheet or check form responses manually to see if any new potential clients had reached out. This manual checking wasted time and slowed down how fast they could reply to new leads.
 
-Automation Logic: A Make.com scenario acts as the backend bridge. It detects new form entries instantly without manual tracking.
+The Solution :
+To fix this, I used Make.com to build an automated data pipeline. Now, the moment a new lead submits their information via a Google Form, the workflow instantly captures that data, formats it, and shoots a clean message alert directly into the team's internal Discord channel.
 
-Real-Time Notifications: The pipeline parses the incoming data, formats it into clean text, and pushes a live message instantly to a Discord channel.
+This completely removes the manual checking and lets the team act on new opportunities the exact second they come in.
 
-Files Included:
-
-Visual layout screenshots of the Google Form, responses, and the Make.com workspace map.
-
-The raw .json workflow blueprint file (ready to be imported and reused by other teams).
+I have also imported blueprint for the team to use. [ .json ]
